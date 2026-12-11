@@ -1,0 +1,84 @@
+# Example CV data file (fictional person — all details are made up).
+# Copy this file and edit it with your own information, then run:
+#   python -m cv_builder build examples/alex-example.yaml
+
+name: Alex Example
+title: Frontend Developer
+
+contact:
+  email: alex@example.com
+  phone: +1 555 010 2030
+  location: Springfield
+  website: https://example.com
+  linkedin: https://linkedin.com/in/alexexample
+  github: https://github.com/alexexample
+
+summary: >
+  Frontend developer with 4 years of experience building fast, accessible
+  web applications with React and TypeScript. I care about clean code,
+  good design, and shipping products people enjoy using.
+
+experience:
+  - role: Frontend Developer
+    company: Example Corp
+    location: Springfield
+    start: "2022-01"
+    end: Present
+    bullets:
+      - Built and maintain the customer dashboard used by 40,000 monthly users, improving load time by 35%.
+      - Led the migration from class components to React hooks and TypeScript across 12 repositories.
+      - Introduced automated visual regression testing, cutting UI bugs in production by half.
+
+  - role: Junior Web Developer
+    company: Startup Studio
+    location: Springfield
+    start: "2020-06"
+    end: "2021-12"
+    bullets:
+      - Shipped responsive marketing pages and landing pages for 8 clients.
+      - Worked with designers to turn Figma mockups into pixel-accurate HTML and CSS.
+
+education:
+  - degree: BSc Computer Science
+    school: Example University
+    location: Springfield
+    start: "2016"
+    end: "2020"
+    details:
+      - Graduated with honours; final-year project on accessible web components.
+
+skills:
+  Languages:
+    - JavaScript
+    - TypeScript
+    - HTML
+    - CSS
+  Frameworks:
+    - React
+    - Vue
+    - Next.js
+  Tools:
+    - Git
+    - Docker
+    - Figma
+    - Jest
+
+projects:
+  - name: Skill Showcase
+    description: A demo app implemented in five frontend frameworks to compare their ergonomics.
+    technologies:
+      - React
+      - Vue
+      - Svelte
+    link: https://example.com/skill-showcase
+  - name: Weekend Weather Widget
+    description: A tiny, dependency-free weather widget that works offline after first load.
+    technologies:
+      - JavaScript
+      - CSS
+
+languages:
+  - language: English
+    level: Native
+  - language: Spanish
+    level: Intermediate

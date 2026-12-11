@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cv-builder"
+version = "1.0.0"
+description = "Build a clean, professional CV (HTML and PDF) from a simple YAML or JSON data file."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = [
+    "PyYAML==6.0.2",
+    "reportlab==5.1.3",
+]
+
+[project.scripts]
+cv-builder = "cv_builder.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cv_builder*"]
